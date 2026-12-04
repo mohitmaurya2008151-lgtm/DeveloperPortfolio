@@ -7,7 +7,7 @@ Fill in the specifications using your Linux terminal commands (`lscpu`, `free -h
 | CPU model and core count | 13th Gen Intel(R) Core(TM) i7-13650HX; 10 physical cores (20 logical CPUs) |
 | Total RAM available to WSL | 7.6 GiB |
 | Available RAM at the time of the command | 6.9 GiB |
-| WSL storage shown by `lsblk` | 1 TB virtual disk (`/dev/sdd`); WSL does not report whether the underlying physical drive is an SSD or HDD |
+| Primary storage | Windows system volume `C:` is a 175 GB SSD (confirmed in Windows Optimize Drives). WSL also reports a separate 1 TB virtual disk for its Linux filesystem. |
 | Operating system and kernel | Ubuntu 26.04.1 LTS on WSL 2; kernel `6.18.58.1-microsoft-standard-WSL2` |
 
 ## Binary Number Representation
