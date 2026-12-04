@@ -1,0 +1,16 @@
+========================================
+System Information Report
+Name: Mohit Maurya | Roll Number: 2601010145
+Date: 2026-12-03
+========================================
+CPU: 13th Gen Intel(R) Core(TM) i7-13650HX
+Physical cores: 10
+Memory: Total: 7.6Gi | Used: 547Mi
+
+Top 3 processes by CPU usage:
+    PID COMMAND         %CPU
+      1 systemd          0.0
+     87 systemd-udevd    0.0
+    124 networkd-dispat  0.0
+
+Report generated successfully.
